@@ -30,7 +30,7 @@ function SocialDock() {
     {
   icon: <MdEmail size={24} />,
   link: "https://mail.google.com/mail/?view=cm&fs=1&to=sathyamoorthyinfotech@gmail.com",
-},
+}cd,
   ];
 
   return (
